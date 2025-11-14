@@ -1,0 +1,22 @@
+{
+  "name": "EcoWaste Indonesia - Solusi Pengelolaan Sampah",
+  "short_name": "EcoWaste",
+  "description": "Solusi terpadu untuk pengelolaan sampah dan recycling di Indonesia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["business", "utilities", "lifestyle"],
+  "lang": "id-ID",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}
